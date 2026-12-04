@@ -1,0 +1,4 @@
+:HL["/prosto-mebel/_next/static/chunks/09lsx_omfkifh.css","style"]
+:HL["/prosto-mebel/_next/static/media/inter_tight_cyrillic_wght_normal.p.1e6e0rham8pp2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"_EU0duC25Gwk-QSaI7mfc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
